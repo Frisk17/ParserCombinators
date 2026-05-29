@@ -1,0 +1,6 @@
+name = "ParserCombinators"
+version = "0.1.0"
+defaultTargets = ["ParserCombinators"]
+
+[[lean_lib]]
+name = "ParserCombinators"
